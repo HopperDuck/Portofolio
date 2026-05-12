@@ -1,0 +1,191 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    text-align: center;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background: blue;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+.navbar button {
+    margin-left: auto;
+    background: red;
+    padding: 8px 15px;
+}
+
+.container {
+    position: relative;
+
+    width: 100%;
+    height: calc(100vh - 80px);
+
+    margin-bottom: 20px; 
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-shadow: 0 0 10px black;
+}
+
+.container1 {
+    background: white;
+    padding: 30px;
+    margin: 120px auto;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px gray;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input {
+    width: 45%;
+    border-radius: 1vw;
+    border: none;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 5px 10px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: 0.8s;
+}
+
+.slide.active {
+    opacity: 1;
+    z-index: 0;
+}
+
+.button1{
+    
+    margin-left: -95vw;
+}
+
+.button2 {
+    margin-left: 95vw;
+    margin-top: -2vw;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+}
+#about {
+    background-image: url("images/image2.png");
+}
+
+.about1 {
+    background-color: blue;
+    border-radius: 0.5vw;
+    width: 30vw;
+    height: 15vw;
+    position: absolute;
+    margin-left: -60vw;
+}
+.about2 {
+    background-color: rgb(255, 0, 0);
+    border-radius: 0.5vw;
+    width: 30vw;
+    height: 15vw;
+    position: absolute;
+    margin-left: 60vw;
+}
+.invis{
+    color: blue;
+}
+
+.invis2{
+    color: red;
+}
+
+
+#resume {
+    background-image: url("images/Resume.png");
+}
+.resume1 {
+    background-color: blue;
+    border-radius: 0.5vw;
+    width: 30vw;
+    height: 15vw;
+    position: absolute;
+    margin-left: -60vw;
+}
+.resume2 {
+    background-color: rgb(255, 0, 0);
+    border-radius: 0.5vw;
+    width: 30vw;
+    height: 15vw;
+    position: absolute;
+    margin-left: 60vw;
+}
+#services {
+    background-image: url("images/Screenshot 2025-12-26 154359.png");
+}
+
+#portfolio {
+    background-image: url("images/Portofolio.png");
+}
+
+#contact {
+    background-image: url("images/image.png");
+}

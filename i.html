@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Slider Test</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        .container {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+            color: white;
+            text-align: center;
+        }
+
+        .slider {
+            position: absolute;
+            inset: 0;
+        }
+
+        .slide {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: 0.8s;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            top: 40%;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="slider">
+        <div class="slide active" style="background:red;"></div>
+        <div class="slide" style="background:blue;"></div>
+        <div class="slide" style="background:green;"></div>
+    </div>
+
+    <div class="content">
+        <h1>Slider Working ✅</h1>
+
+        <button onclick="prevSlide()">Prev</button>
+        <button onclick="nextSlide()">Next</button>
+    </div>
+
+</div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let current = 0;
+
+function showSlide(i) {
+    slides[current].classList.remove("active");
+    current = i;
+    slides[current].classList.add("active");
+}
+
+function nextSlide() {
+    let next = (current + 1) % slides.length;
+    showSlide(next);
+}
+
+function prevSlide() {
+    let prev = (current - 1 + slides.length) % slides.length;
+    showSlide(prev);
+}
+</script>
+
+</body>
+</html>

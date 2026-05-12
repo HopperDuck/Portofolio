@@ -1,0 +1,144 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111; /* biar gap keliatan elegan */
+    text-align: center;
+    margin: 0;
+}
+
+/* SMOOTH SCROLL */
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+    background: blue;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* NAV LINK */
+.navbar a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* LOGOUT BUTTON */
+.navbar button {
+    margin-left: auto;
+    background: red;
+    padding: 8px 15px;
+}
+
+/* SECTION / SLIDE */
+.container {
+    position: relative;
+
+    width: 100%;
+    height: calc(100vh - 80px); /* biar pas sama navbar */
+
+    margin-bottom: 20px; /* 🔥 INI GAP ANTAR SLIDE */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-shadow: 0 0 10px black;
+}
+
+/* LOGIN BOX */
+.container1 {
+    background: white;
+    padding: 30px;
+    margin: 120px auto;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px gray;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+/* INPUT */
+input {
+    width: 90%;
+    border-radius: 1vw;
+    border: none;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+/* BACKGROUND IMAGES */
+#home {
+    background-image: url("images/WIN_20260428_07_51_36_Pro.jpg");
+}
+
+#about {
+    background-image: url("images/image2.png");
+}
+
+#resume {
+    background-image: url("images/Resume.png");
+}
+
+#services {
+    background-image: url("images/Screenshot 2025-12-26 154359.png");
+}
+
+#portfolio {
+    background-image: url("images/Portofolio.png");
+}
+
+#contact {
+    background-image: url("images/image.png");
+}
+
+/* OPTIONAL OVERLAY (BIAR TEKS KELIATAN) */
+.container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+}
+
+.container * {
+    position: relative;
+}
